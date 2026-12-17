@@ -3,7 +3,7 @@
 **面向真实商业与金融投研场景的可核对 Deep Research Agent 工作台**  
 *An Evidence-First Financial & Commercial Deep Research Agent with Live SEC EDGAR / A-Share Connectors, Deterministic Decimal Math, Hybrid RAG, Bounded Self-Reflection, and Claim-Level Audit.*
 
-[![CI](https://img.shields.io/badge/CI-Offline%20Tests%20%2B%2016--Case%20Benchmark-0A5C4F)](#可复现评测与真实运行数据)
+[![CI](https://github.com/Tomorrow615/shangzhi-research-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Tomorrow615/shangzhi-research-agent/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20%2B%20SQLAlchemy-009688)
 ![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20TypeScript-61DAFB?logo=react&logoColor=black)
