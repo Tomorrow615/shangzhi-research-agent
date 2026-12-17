@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "snapshot": "Apple FY2025 & FY2026, scoped retrieval",
+  "items": [
+    {
+      "question": "FY2026 研发费用增速是否超过总营收增速？对比两项指标。",
+      "run": {
+        "version": 1,
+        "mode": "deepseek",
+        "reason": null,
+        "claims": [
+          {
+            "text": "FY2026 研发费用同比增速为 32.46%，高于总营收同比增速 15.06%，研发费用增速超过总营收增速。",
+            "source_ids": [
+              "SRC_011",
+              "SRC_001"
+            ]
+          },
+          {
+            "text": "FY2026 研发费用为 45765 百万美元，较 FY2025 的 34550 百万美元增加 11215 百万美元。",
+            "source_ids": [
+              "SRC_011"
+            ]
+          },
+          {
+            "text": "FY2026 总营收为 478834 百万美元，较 FY2025 的 416161 百万美元增加 62673 百万美元。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "name": "bm25",
+            "ids": [
+              "SRC_011",
+              "SRC_001"
+            ],
+            "scores": {
+              "SRC_011": 13.70951,
+              "SRC_001": 9.22907
+            },
+            "ms": 1,
+            "count": 28
+          },
+          {
+            "name": "model",
+            "ms": 1338,
+            "action": "tool",
+            "prompt_tokens": 705,
+            "completion_tokens": 45
+          },
+          {
+            "name": "compare_metrics",
+            "ids": [
+              "SRC_011",
+              "SRC_001"
+            ],
+            "ms": 1
+          },
+          {
+            "name": "model",
+            "ms": 534,
+            "action": "answer",
+            "prompt_tokens": 441,
+            "completion_tokens": 149
+          },
+          {
+            "name": "verify",
+            "accepted": 3,
+            "rejected": []
+          }
+        ],
+        "calculations": {
+          "SRC_011": {
+            "name": "研发费用",
+            "year": 2026,
+            "previous": 34550,
+            "current": 45765,
+            "delta": 11215,
+            "growth_pct": "32.46",
+            "unit": "百万美元"
+          },
+          "SRC_001": {
+            "name": "总营收",
+            "year": 2026,
+            "previous": 416161,
+            "current": 478834,
+            "delta": 62673,
+            "growth_pct": "15.06",
+            "unit": "百万美元"
+          }
+        },
+        "usage": {
+          "calls": 2,
+          "prompt_tokens": 1146,
+          "completion_tokens": 194
+        },
+        "duration_ms": 1875,
+        "budget": 2,
+        "model": "deepseek-flash",
+        "read_ids": [
+          "SRC_011",
+          "SRC_001"
+        ]
+      }
+    },
+    {
+      "question": "FY2026 员工人数是多少？",
+      "run": {
+        "version": 1,
+        "mode": "abstain",
+        "reason": "no_match",
+        "claims": [],
+        "events": [
+          {
+            "name": "bm25",
+            "ids": [],
+            "scores": {},
+            "ms": 0,
+            "count": 28
+          },
+          {
+            "name": "verify",
+            "accepted": 0,
+            "rejected": []
+          }
+        ],
+        "calculations": {},
+        "usage": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "duration_ms": 0,
+        "budget": 2,
+        "model": "deepseek-flash",
+        "read_ids": []
+      }
+    }
+  ]
+}

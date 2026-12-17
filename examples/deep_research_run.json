@@ -1,0 +1,2179 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "task_id": 13,
+      "source": "apple_vs_microsoft",
+      "question": "对比 FY2025 Apple 与 Microsoft 的总营收、毛利率、营业利润率及研发费用率，分析两家公司盈利结构差异并说明口径边界。",
+      "status": "COMPLETED",
+      "run": {
+        "version": 2,
+        "mode": "deepseek",
+        "reason": null,
+        "claims": [
+          {
+            "text": "Apple 营收规模约为 Microsoft 的 1.48 倍，当期差额 134437 百万美元，但同比增速落后 Microsoft 8.50 个百分点。",
+            "source_ids": [
+              "SRC_015",
+              "SRC_029"
+            ]
+          },
+          {
+            "text": "FY2025 Apple 毛利润 195201 百万美元，毛利率 46.91%，较 FY2024 的 46.21% 提升 0.70 个百分点。",
+            "source_ids": [
+              "SRC_028",
+              "SRC_015"
+            ]
+          },
+          {
+            "text": "FY2025 Microsoft 毛利润 193893 百万美元，毛利率 68.82%，较 FY2024 的 69.76% 下降 0.94 个百分点。",
+            "source_ids": [
+              "SRC_030",
+              "SRC_029"
+            ]
+          },
+          {
+            "text": "两家公司毛利润绝对额几乎持平（Apple 为 Microsoft 的 1.01 倍，差额 1308 百万美元），但 Microsoft 毛利率显著更高，反映其收入结构中软件与服务占比更高、直接成本占比更低。",
+            "source_ids": [
+              "SRC_028",
+              "SRC_030"
+            ]
+          },
+          {
+            "text": "FY2025 Apple 营业利润 133050 百万美元，营业利润率 31.97%，同比提升 0.46 个百分点。",
+            "source_ids": [
+              "SRC_027",
+              "SRC_015"
+            ]
+          },
+          {
+            "text": "FY2025 Microsoft 营业利润 128528 百万美元，营业利润率 45.62%，同比提升 0.98 个百分点。",
+            "source_ids": [
+              "SRC_031",
+              "SRC_029"
+            ]
+          },
+          {
+            "text": "FY2025 Apple 研发费用 34550 百万美元，研发费用率 8.30%，同比提升 0.28 个百分点。",
+            "source_ids": [
+              "SRC_025",
+              "SRC_015"
+            ]
+          },
+          {
+            "text": "FY2025 Microsoft 研发费用 32488 百万美元，研发费用率 11.53%，同比下降 0.51 个百分点。",
+            "source_ids": [
+              "SRC_033",
+              "SRC_029"
+            ]
+          },
+          {
+            "text": "结构差异：Apple 以硬件产品为主，毛利率较低但营收体量大；Microsoft 以软件与云服务为主，毛利率与营业利润率均更高，且研发投入强度更大，属于高毛利、高费用投入、高营业利润率的模式。",
+            "source_ids": [
+              "SRC_015",
+              "SRC_028",
+              "SRC_030",
+              "SRC_033"
+            ]
+          },
+          {
+            "text": "口径边界一：Apple 财年截至每年 9 月最后一个周六，Microsoft 财年截至每年 6 月 30 日，两者 FY2025 覆盖的日历区间并不完全重合，同比与横向对比均受此影响。",
+            "source_ids": [
+              "SRC_045"
+            ]
+          },
+          {
+            "text": "口径边界二：两家公司共同覆盖的完整对比财年为 FY2024 与 FY2025，金额单位均为百万美元；当前快照仅含合并损益表及核心业务/地区分部年度收入，不含员工数、市值、资产负债表项目、单季度数据或产品出货量。",
+            "source_ids": [
+              "SRC_045",
+              "SRC_046"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "name": "security_scan",
+            "scanned_docs": 46,
+            "flagged_ids": [],
+            "alerts": [],
+            "status": "clean"
+          },
+          {
+            "name": "hybrid",
+            "ids": [
+              "SRC_025",
+              "SRC_033",
+              "SRC_031",
+              "SRC_029",
+              "SRC_027",
+              "SRC_015",
+              "SRC_030",
+              "SRC_028",
+              "SRC_032",
+              "SRC_026",
+              "SRC_045",
+              "SRC_046"
+            ],
+            "scores": {
+              "SRC_025": 5.6795,
+              "SRC_033": 5.673,
+              "SRC_031": 4.6215,
+              "SRC_029": 4.5822,
+              "SRC_027": 4.5417,
+              "SRC_015": 4.5401,
+              "SRC_030": 4.4693,
+              "SRC_028": 4.4403,
+              "SRC_032": 3.9225,
+              "SRC_026": 3.8769,
+              "SRC_045": 2.0002,
+              "SRC_046": 1.6135
+            },
+            "ms": 2,
+            "count": 46,
+            "details": [
+              {
+                "id": "SRC_025",
+                "score": 5.6795,
+                "bm25": 21.7045,
+                "vector": 0.4057,
+                "rrf": 0.05621,
+                "rerank": 5.6795,
+                "matched_concepts": [
+                  "cost_expense",
+                  "rd"
+                ]
+              },
+              {
+                "id": "SRC_033",
+                "score": 5.673,
+                "bm25": 21.7045,
+                "vector": 0.4057,
+                "rrf": 0.05607,
+                "rerank": 5.673,
+                "matched_concepts": [
+                  "cost_expense",
+                  "rd"
+                ]
+              },
+              {
+                "id": "SRC_031",
+                "score": 4.6215,
+                "bm25": 14.7687,
+                "vector": 0.304,
+                "rrf": 0.05159,
+                "rerank": 4.6215,
+                "matched_concepts": [
+                  "operating_income"
+                ]
+              },
+              {
+                "id": "SRC_029",
+                "score": 4.5822,
+                "bm25": 13.3557,
+                "vector": 0.3304,
+                "rrf": 0.05071,
+                "rerank": 4.5822,
+                "matched_concepts": [
+                  "total_revenue"
+                ]
+              },
+              {
+                "id": "SRC_027",
+                "score": 4.5417,
+                "bm25": 14.7687,
+                "vector": 0.287,
+                "rrf": 0.04982,
+                "rerank": 4.5417,
+                "matched_concepts": [
+                  "operating_income"
+                ]
+              },
+              {
+                "id": "SRC_015",
+                "score": 4.5401,
+                "bm25": 19.7976,
+                "vector": 0.3181,
+                "rrf": 0.04978,
+                "rerank": 4.5401,
+                "matched_concepts": [
+                  "total_revenue"
+                ]
+              },
+              {
+                "id": "SRC_030",
+                "score": 4.4693,
+                "bm25": 9.0253,
+                "vector": 0.2938,
+                "rrf": 0.04821,
+                "rerank": 4.4693,
+                "matched_concepts": [
+                  "gross_margin"
+                ]
+              },
+              {
+                "id": "SRC_028",
+                "score": 4.4403,
+                "bm25": 8.102,
+                "vector": 0.2938,
+                "rrf": 0.04756,
+                "rerank": 4.4403,
+                "matched_concepts": [
+                  "gross_margin"
+                ]
+              },
+              {
+                "id": "SRC_032",
+                "score": 3.9225,
+                "bm25": 6.8174,
+                "vector": 0.322,
+                "rrf": 0.04828,
+                "rerank": 3.9225,
+                "matched_concepts": [
+                  "net_income"
+                ]
+              },
+              {
+                "id": "SRC_026",
+                "score": 3.8769,
+                "bm25": 6.8174,
+                "vector": 0.3022,
+                "rrf": 0.04726,
+                "rerank": 3.8769,
+                "matched_concepts": [
+                  "net_income"
+                ]
+              },
+              {
+                "id": "SRC_045",
+                "score": 2.0002,
+                "bm25": 16.1215,
+                "vector": 0.2275,
+                "rrf": 0.02889,
+                "rerank": 2.0002,
+                "matched_concepts": []
+              },
+              {
+                "id": "SRC_046",
+                "score": 1.6135,
+                "bm25": 8.5704,
+                "vector": 0.0,
+                "rrf": 0.0203,
+                "rerank": 1.6135,
+                "matched_concepts": []
+              }
+            ],
+            "rewrite": {
+              "original": "对比 FY2025 Apple 与 Microsoft 的总营收、毛利率、营业利润率及研发费用率，分析两家公司盈利结构差异并说明口径边界。",
+              "entities": [
+                "Apple",
+                "Microsoft"
+              ],
+              "years": [
+                2025
+              ],
+              "concepts": [
+                "cost_expense",
+                "gross_margin",
+                "net_income",
+                "operating_income",
+                "rd",
+                "total_revenue"
+              ],
+              "inferred_ratios": [
+                [
+                  "毛利润",
+                  "总营收",
+                  "毛利率"
+                ],
+                [
+                  "营业利润",
+                  "总营收",
+                  "营业利润率"
+                ],
+                [
+                  "研发费用",
+                  "总营收",
+                  "研发费用率"
+                ]
+              ],
+              "expanded_queries": [
+                "对比 FY2025 Apple 与 Microsoft 的总营收、毛利率、营业利润率及研发费用率，分析两家公司盈利结构差异并说明口径边界。",
+                "毛利润 总营收 营业利润 研发费用 净利润 总收入 净销售额 毛利 毛利率 经营利润 营业利润率 净利 净利率 研发支出 研发投入 成本 算力 推理"
+              ]
+            }
+          },
+          {
+            "name": "model",
+            "ms": 1407,
+            "action": "tool",
+            "prompt_tokens": 2485,
+            "completion_tokens": 261
+          },
+          {
+            "name": "plan",
+            "steps": [
+              {
+                "id": "s1",
+                "title": "读取 Apple FY2025 营收/毛利/营业利润/研发费用原文",
+                "status": "in_progress",
+                "note": ""
+              },
+              {
+                "id": "s2",
+                "title": "读取 Microsoft FY2025 对应指标原文",
+                "status": "pending",
+                "note": ""
+              },
+              {
+                "id": "s3",
+                "title": "计算毛利率、营业利润率、研发费用率并跨公司对比",
+                "status": "pending",
+                "note": ""
+              },
+              {
+                "id": "s4",
+                "title": "梳理财年与口径边界说明",
+                "status": "pending",
+                "note": ""
+              }
+            ],
+            "ms": 1
+          },
+          {
+            "name": "read_materials",
+            "ids": [
+              "SRC_015",
+              "SRC_028",
+              "SRC_027",
+              "SRC_025"
+            ],
+            "ms": 5
+          },
+          {
+            "name": "read_materials",
+            "ids": [
+              "SRC_029",
+              "SRC_030",
+              "SRC_031",
+              "SRC_033"
+            ],
+            "ms": 4
+          },
+          {
+            "name": "model",
+            "ms": 1411,
+            "action": "tool",
+            "prompt_tokens": 3491,
+            "completion_tokens": 506
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_028",
+              "SRC_015"
+            ],
+            "calc_id": "RATIO_001",
+            "label": "Apple 毛利率",
+            "ms": 3
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_027",
+              "SRC_015"
+            ],
+            "calc_id": "RATIO_002",
+            "label": "Apple 营业利润率",
+            "ms": 3
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_025",
+              "SRC_015"
+            ],
+            "calc_id": "RATIO_003",
+            "label": "Apple 研发费用率",
+            "ms": 3
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_030",
+              "SRC_029"
+            ],
+            "calc_id": "RATIO_004",
+            "label": "Microsoft 毛利率",
+            "ms": 3
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_031",
+              "SRC_029"
+            ],
+            "calc_id": "RATIO_005",
+            "label": "Microsoft 营业利润率",
+            "ms": 3
+          },
+          {
+            "name": "calculate_ratio",
+            "ids": [
+              "SRC_033",
+              "SRC_029"
+            ],
+            "calc_id": "RATIO_006",
+            "label": "Microsoft 研发费用率",
+            "ms": 3
+          },
+          {
+            "name": "read_materials",
+            "ids": [
+              "SRC_045",
+              "SRC_046"
+            ],
+            "ms": 3
+          },
+          {
+            "name": "model",
+            "ms": 1344,
+            "action": "tool",
+            "prompt_tokens": 5399,
+            "completion_tokens": 325
+          },
+          {
+            "name": "cross_compare",
+            "ids": [
+              "SRC_015",
+              "SRC_029"
+            ],
+            "calc_id": "CMP_001",
+            "ms": 3
+          },
+          {
+            "name": "cross_compare",
+            "ids": [
+              "SRC_028",
+              "SRC_030"
+            ],
+            "calc_id": "CMP_002",
+            "ms": 3
+          },
+          {
+            "name": "cross_compare",
+            "ids": [
+              "SRC_027",
+              "SRC_031"
+            ],
+            "calc_id": "CMP_003",
+            "ms": 3
+          },
+          {
+            "name": "cross_compare",
+            "ids": [
+              "SRC_025",
+              "SRC_033"
+            ],
+            "calc_id": "CMP_004",
+            "ms": 3
+          },
+          {
+            "name": "model",
+            "ms": 1404,
+            "action": "tool",
+            "prompt_tokens": 7055,
+            "completion_tokens": 158
+          },
+          {
+            "name": "plan",
+            "steps": [
+              {
+                "id": "s1",
+                "title": "读取 Apple FY2025 营收/毛利/营业利润/研发费用原文",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s2",
+                "title": "读取 Microsoft FY2025 对应指标原文",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s3",
+                "title": "计算毛利率、营业利润率、研发费用率并跨公司对比",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s4",
+                "title": "梳理财年与口径边界说明",
+                "status": "done",
+                "note": ""
+              }
+            ],
+            "ms": 2
+          },
+          {
+            "name": "model",
+            "ms": 5790,
+            "action": "answer",
+            "prompt_tokens": 7235,
+            "completion_tokens": 1523
+          },
+          {
+            "name": "reflect",
+            "status": "retrying",
+            "rejected_count": 4,
+            "reasons": [
+              "unsupported_number",
+              "unsupported_number",
+              "unsupported_number",
+              "unsupported_number"
+            ]
+          },
+          {
+            "name": "model",
+            "ms": 4093,
+            "action": "reflect",
+            "prompt_tokens": 7277,
+            "completion_tokens": 1372
+          },
+          {
+            "name": "reflect",
+            "status": "done",
+            "before_rejected": 4,
+            "after_rejected": 4,
+            "repaired": 0
+          },
+          {
+            "name": "verify",
+            "accepted": 11,
+            "rejected": [
+              "unsupported_number",
+              "unsupported_number",
+              "metric_mismatch",
+              "metric_mismatch"
+            ]
+          }
+        ],
+        "calculations": {
+          "RATIO_001": {
+            "kind": "ratio",
+            "name": "Apple 毛利率",
+            "entity": "Apple",
+            "year": 2025,
+            "numerator_name": "毛利润",
+            "denominator_name": "总营收",
+            "numerator_current": 195201,
+            "denominator_current": 416161,
+            "numerator_previous": 180683,
+            "denominator_previous": 391035,
+            "current_pct": "46.91",
+            "previous_pct": "46.21",
+            "pp_delta": "0.70",
+            "unit": "%",
+            "numerator_id": "SRC_028",
+            "denominator_id": "SRC_015"
+          },
+          "RATIO_002": {
+            "kind": "ratio",
+            "name": "Apple 营业利润率",
+            "entity": "Apple",
+            "year": 2025,
+            "numerator_name": "营业利润",
+            "denominator_name": "总营收",
+            "numerator_current": 133050,
+            "denominator_current": 416161,
+            "numerator_previous": 123216,
+            "denominator_previous": 391035,
+            "current_pct": "31.97",
+            "previous_pct": "31.51",
+            "pp_delta": "0.46",
+            "unit": "%",
+            "numerator_id": "SRC_027",
+            "denominator_id": "SRC_015"
+          },
+          "RATIO_003": {
+            "kind": "ratio",
+            "name": "Apple 研发费用率",
+            "entity": "Apple",
+            "year": 2025,
+            "numerator_name": "研发费用",
+            "denominator_name": "总营收",
+            "numerator_current": 34550,
+            "denominator_current": 416161,
+            "numerator_previous": 31370,
+            "denominator_previous": 391035,
+            "current_pct": "8.30",
+            "previous_pct": "8.02",
+            "pp_delta": "0.28",
+            "unit": "%",
+            "numerator_id": "SRC_025",
+            "denominator_id": "SRC_015"
+          },
+          "RATIO_004": {
+            "kind": "ratio",
+            "name": "Microsoft 毛利率",
+            "entity": "Microsoft",
+            "year": 2025,
+            "numerator_name": "毛利润",
+            "denominator_name": "总营收",
+            "numerator_current": 193893,
+            "denominator_current": 281724,
+            "numerator_previous": 171008,
+            "denominator_previous": 245122,
+            "current_pct": "68.82",
+            "previous_pct": "69.76",
+            "pp_delta": "-0.94",
+            "unit": "%",
+            "numerator_id": "SRC_030",
+            "denominator_id": "SRC_029"
+          },
+          "RATIO_005": {
+            "kind": "ratio",
+            "name": "Microsoft 营业利润率",
+            "entity": "Microsoft",
+            "year": 2025,
+            "numerator_name": "营业利润",
+            "denominator_name": "总营收",
+            "numerator_current": 128528,
+            "denominator_current": 281724,
+            "numerator_previous": 109433,
+            "denominator_previous": 245122,
+            "current_pct": "45.62",
+            "previous_pct": "44.64",
+            "pp_delta": "0.98",
+            "unit": "%",
+            "numerator_id": "SRC_031",
+            "denominator_id": "SRC_029"
+          },
+          "RATIO_006": {
+            "kind": "ratio",
+            "name": "Microsoft 研发费用率",
+            "entity": "Microsoft",
+            "year": 2025,
+            "numerator_name": "研发费用",
+            "denominator_name": "总营收",
+            "numerator_current": 32488,
+            "denominator_current": 281724,
+            "numerator_previous": 29510,
+            "denominator_previous": 245122,
+            "current_pct": "11.53",
+            "previous_pct": "12.04",
+            "pp_delta": "-0.51",
+            "unit": "%",
+            "numerator_id": "SRC_033",
+            "denominator_id": "SRC_029"
+          },
+          "CMP_001": {
+            "kind": "cross_compare",
+            "name": "Apple vs Microsoft FY2025 总营收",
+            "entity_a": "Apple",
+            "entity_b": "Microsoft",
+            "metric_a": {
+              "name": "总营收",
+              "year": 2025,
+              "previous": 391035,
+              "current": 416161,
+              "delta": 25126,
+              "growth_pct": "6.43",
+              "unit": "百万美元"
+            },
+            "metric_b": {
+              "name": "总营收",
+              "year": 2025,
+              "previous": 245122,
+              "current": 281724,
+              "delta": 36602,
+              "growth_pct": "14.93",
+              "unit": "百万美元"
+            },
+            "current_diff": 134437,
+            "multiple": "1.48",
+            "growth_diff_pp": "-8.50",
+            "caveat": "注：Apple 财年截止 9 月底，Microsoft 财年截止 6 月底。",
+            "unit": "百万美元",
+            "source_id_a": "SRC_015",
+            "source_id_b": "SRC_029"
+          },
+          "CMP_002": {
+            "kind": "cross_compare",
+            "name": "Apple vs Microsoft FY2025 毛利润",
+            "entity_a": "Apple",
+            "entity_b": "Microsoft",
+            "metric_a": {
+              "name": "毛利润",
+              "year": 2025,
+              "previous": 180683,
+              "current": 195201,
+              "delta": 14518,
+              "growth_pct": "8.04",
+              "unit": "百万美元"
+            },
+            "metric_b": {
+              "name": "毛利润",
+              "year": 2025,
+              "previous": 171008,
+              "current": 193893,
+              "delta": 22885,
+              "growth_pct": "13.38",
+              "unit": "百万美元"
+            },
+            "current_diff": 1308,
+            "multiple": "1.01",
+            "growth_diff_pp": "-5.34",
+            "caveat": "注：Apple 财年截止 9 月底，Microsoft 财年截止 6 月底。",
+            "unit": "百万美元",
+            "source_id_a": "SRC_028",
+            "source_id_b": "SRC_030"
+          },
+          "CMP_003": {
+            "kind": "cross_compare",
+            "name": "Apple vs Microsoft FY2025 营业利润",
+            "entity_a": "Apple",
+            "entity_b": "Microsoft",
+            "metric_a": {
+              "name": "营业利润",
+              "year": 2025,
+              "previous": 123216,
+              "current": 133050,
+              "delta": 9834,
+              "growth_pct": "7.98",
+              "unit": "百万美元"
+            },
+            "metric_b": {
+              "name": "营业利润",
+              "year": 2025,
+              "previous": 109433,
+              "current": 128528,
+              "delta": 19095,
+              "growth_pct": "17.45",
+              "unit": "百万美元"
+            },
+            "current_diff": 4522,
+            "multiple": "1.04",
+            "growth_diff_pp": "-9.47",
+            "caveat": "注：Apple 财年截止 9 月底，Microsoft 财年截止 6 月底。",
+            "unit": "百万美元",
+            "source_id_a": "SRC_027",
+            "source_id_b": "SRC_031"
+          },
+          "CMP_004": {
+            "kind": "cross_compare",
+            "name": "Apple vs Microsoft FY2025 研发费用",
+            "entity_a": "Apple",
+            "entity_b": "Microsoft",
+            "metric_a": {
+              "name": "研发费用",
+              "year": 2025,
+              "previous": 31370,
+              "current": 34550,
+              "delta": 3180,
+              "growth_pct": "10.14",
+              "unit": "百万美元"
+            },
+            "metric_b": {
+              "name": "研发费用",
+              "year": 2025,
+              "previous": 29510,
+              "current": 32488,
+              "delta": 2978,
+              "growth_pct": "10.09",
+              "unit": "百万美元"
+            },
+            "current_diff": 2062,
+            "multiple": "1.06",
+            "growth_diff_pp": "0.05",
+            "caveat": "注：Apple 财年截止 9 月底，Microsoft 财年截止 6 月底。",
+            "unit": "百万美元",
+            "source_id_a": "SRC_025",
+            "source_id_b": "SRC_033"
+          }
+        },
+        "usage": {
+          "calls": 6,
+          "prompt_tokens": 32942,
+          "completion_tokens": 4145
+        },
+        "duration_ms": 15756,
+        "budget": 7,
+        "model": "deepseek-flash",
+        "read_ids": [
+          "SRC_015",
+          "SRC_028",
+          "SRC_027",
+          "SRC_025",
+          "SRC_029",
+          "SRC_030",
+          "SRC_031",
+          "SRC_033",
+          "SRC_045",
+          "SRC_046"
+        ],
+        "executive_summary": "FY2025 Apple 总营收 416161 百万美元，约为 Microsoft 281724 百万美元的 1.48 倍，但 Microsoft 营收增速 14.93% 高于 Apple 的 6.43%。Microsoft 毛利率 68.82%、营业利润率 45.62% 均显著高于 Apple 的 46.91% 与 31.97%；Apple 研发费用率 8.30% 低于 Microsoft 的 11.53%。两家公司财年截止日不同，对比存在口径边界。",
+        "sections": [
+          {
+            "title": "一、营收规模与增速：Apple 体量领先，Microsoft 增长更快",
+            "claims": [
+              {
+                "text": "Apple 营收规模约为 Microsoft 的 1.48 倍，当期差额 134437 百万美元，但同比增速落后 Microsoft 8.50 个百分点。",
+                "source_ids": [
+                  "SRC_015",
+                  "SRC_029"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "二、毛利率：Microsoft 显著更高，但同比回落",
+            "claims": [
+              {
+                "text": "FY2025 Apple 毛利润 195201 百万美元，毛利率 46.91%，较 FY2024 的 46.21% 提升 0.70 个百分点。",
+                "source_ids": [
+                  "SRC_028",
+                  "SRC_015"
+                ]
+              },
+              {
+                "text": "FY2025 Microsoft 毛利润 193893 百万美元，毛利率 68.82%，较 FY2024 的 69.76% 下降 0.94 个百分点。",
+                "source_ids": [
+                  "SRC_030",
+                  "SRC_029"
+                ]
+              },
+              {
+                "text": "两家公司毛利润绝对额几乎持平（Apple 为 Microsoft 的 1.01 倍，差额 1308 百万美元），但 Microsoft 毛利率显著更高，反映其收入结构中软件与服务占比更高、直接成本占比更低。",
+                "source_ids": [
+                  "SRC_028",
+                  "SRC_030"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "三、营业利润率：Microsoft 费用杠杆更强",
+            "claims": [
+              {
+                "text": "FY2025 Apple 营业利润 133050 百万美元，营业利润率 31.97%，同比提升 0.46 个百分点。",
+                "source_ids": [
+                  "SRC_027",
+                  "SRC_015"
+                ]
+              },
+              {
+                "text": "FY2025 Microsoft 营业利润 128528 百万美元，营业利润率 45.62%，同比提升 0.98 个百分点。",
+                "source_ids": [
+                  "SRC_031",
+                  "SRC_029"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "四、研发费用率：Apple 绝对额略高，Microsoft 强度更高",
+            "claims": [
+              {
+                "text": "FY2025 Apple 研发费用 34550 百万美元，研发费用率 8.30%，同比提升 0.28 个百分点。",
+                "source_ids": [
+                  "SRC_025",
+                  "SRC_015"
+                ]
+              },
+              {
+                "text": "FY2025 Microsoft 研发费用 32488 百万美元，研发费用率 11.53%，同比下降 0.51 个百分点。",
+                "source_ids": [
+                  "SRC_033",
+                  "SRC_029"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "五、盈利结构差异与口径边界",
+            "claims": [
+              {
+                "text": "结构差异：Apple 以硬件产品为主，毛利率较低但营收体量大；Microsoft 以软件与云服务为主，毛利率与营业利润率均更高，且研发投入强度更大，属于高毛利、高费用投入、高营业利润率的模式。",
+                "source_ids": [
+                  "SRC_015",
+                  "SRC_028",
+                  "SRC_030",
+                  "SRC_033"
+                ]
+              },
+              {
+                "text": "口径边界一：Apple 财年截至每年 9 月最后一个周六，Microsoft 财年截至每年 6 月 30 日，两者 FY2025 覆盖的日历区间并不完全重合，同比与横向对比均受此影响。",
+                "source_ids": [
+                  "SRC_045"
+                ]
+              },
+              {
+                "text": "口径边界二：两家公司共同覆盖的完整对比财年为 FY2024 与 FY2025，金额单位均为百万美元；当前快照仅含合并损益表及核心业务/地区分部年度收入，不含员工数、市值、资产负债表项目、单季度数据或产品出货量。",
+                "source_ids": [
+                  "SRC_045",
+                  "SRC_046"
+                ]
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "text": "财年截止日不一致（Apple 9 月底、Microsoft 6 月底）导致 FY2025 并非同一日历区间，横向比较存在时间错配风险，尤其在宏观或汇率波动年份可能放大差异。",
+            "source_ids": [
+              "SRC_045"
+            ]
+          },
+          {
+            "text": "毛利率与营业利润率均为按合并损益表口径计算的比率，未剔除业务结构、地区结构与一次性项目影响，不能直接等同于经营效率优劣。",
+            "source_ids": [
+              "SRC_046"
+            ]
+          }
+        ],
+        "information_gaps": [
+          "材料未包含两家公司的分部收入明细与产品/服务结构占比，无法量化硬件与软件服务对毛利率差异的贡献。",
+          "材料不含资产负债表项目、现金储备、员工总数、市值与股价，无法评估资本结构与估值层面的差异。",
+          "材料不含单季度（Q1–Q4）数据，无法观察年内趋势与季节性。",
+          "材料未提供研发费用资本化政策与税收影响，研发费用率的可比性存在口径不确定性。",
+          "材料未包含净利润与每股收益的对比分析所需完整口径说明（虽有净利润指标，但未纳入本次对比范围）。"
+        ],
+        "plan": [
+          {
+            "id": "s1",
+            "title": "读取 Apple FY2025 营收/毛利/营业利润/研发费用原文",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s2",
+            "title": "读取 Microsoft FY2025 对应指标原文",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s3",
+            "title": "计算毛利率、营业利润率、研发费用率并跨公司对比",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s4",
+            "title": "梳理财年与口径边界说明",
+            "status": "done",
+            "note": ""
+          }
+        ],
+        "charts": {
+          "growth_comparison": [],
+          "ratio_comparison": [
+            {
+              "id": "RATIO_001",
+              "source_id": "SRC_028",
+              "entity": "Apple",
+              "year": 2025,
+              "label": "Apple 毛利率",
+              "previous_pct": 46.21,
+              "current_pct": 46.91,
+              "pp_delta": 0.7
+            },
+            {
+              "id": "RATIO_002",
+              "source_id": "SRC_027",
+              "entity": "Apple",
+              "year": 2025,
+              "label": "Apple 营业利润率",
+              "previous_pct": 31.51,
+              "current_pct": 31.97,
+              "pp_delta": 0.46
+            },
+            {
+              "id": "RATIO_003",
+              "source_id": "SRC_025",
+              "entity": "Apple",
+              "year": 2025,
+              "label": "Apple 研发费用率",
+              "previous_pct": 8.02,
+              "current_pct": 8.3,
+              "pp_delta": 0.28
+            },
+            {
+              "id": "RATIO_004",
+              "source_id": "SRC_030",
+              "entity": "Microsoft",
+              "year": 2025,
+              "label": "Microsoft 毛利率",
+              "previous_pct": 69.76,
+              "current_pct": 68.82,
+              "pp_delta": -0.94
+            },
+            {
+              "id": "RATIO_005",
+              "source_id": "SRC_031",
+              "entity": "Microsoft",
+              "year": 2025,
+              "label": "Microsoft 营业利润率",
+              "previous_pct": 44.64,
+              "current_pct": 45.62,
+              "pp_delta": 0.98
+            },
+            {
+              "id": "RATIO_006",
+              "source_id": "SRC_033",
+              "entity": "Microsoft",
+              "year": 2025,
+              "label": "Microsoft 研发费用率",
+              "previous_pct": 12.04,
+              "current_pct": 11.53,
+              "pp_delta": -0.51
+            }
+          ],
+          "entity_comparison": [
+            {
+              "id": "CMP_001",
+              "label": "Apple vs Microsoft FY2025 总营收",
+              "source_id_a": "SRC_015",
+              "source_id_b": "SRC_029",
+              "entity_a": "Apple",
+              "entity_b": "Microsoft",
+              "value_a": 416161,
+              "value_b": 281724,
+              "growth_a": 6.43,
+              "growth_b": 14.93,
+              "multiple": 1.48
+            },
+            {
+              "id": "CMP_002",
+              "label": "Apple vs Microsoft FY2025 毛利润",
+              "source_id_a": "SRC_028",
+              "source_id_b": "SRC_030",
+              "entity_a": "Apple",
+              "entity_b": "Microsoft",
+              "value_a": 195201,
+              "value_b": 193893,
+              "growth_a": 8.04,
+              "growth_b": 13.38,
+              "multiple": 1.01
+            },
+            {
+              "id": "CMP_003",
+              "label": "Apple vs Microsoft FY2025 营业利润",
+              "source_id_a": "SRC_027",
+              "source_id_b": "SRC_031",
+              "entity_a": "Apple",
+              "entity_b": "Microsoft",
+              "value_a": 133050,
+              "value_b": 128528,
+              "growth_a": 7.98,
+              "growth_b": 17.45,
+              "multiple": 1.04
+            },
+            {
+              "id": "CMP_004",
+              "label": "Apple vs Microsoft FY2025 研发费用",
+              "source_id_a": "SRC_025",
+              "source_id_b": "SRC_033",
+              "entity_a": "Apple",
+              "entity_b": "Microsoft",
+              "value_a": 34550,
+              "value_b": 32488,
+              "growth_a": 10.14,
+              "growth_b": 10.09,
+              "multiple": 1.06
+            }
+          ]
+        },
+        "cost_estimate_cny": 0.078319,
+        "security": {
+          "scanned_docs": 46,
+          "flagged_ids": [],
+          "alerts": [],
+          "status": "clean"
+        },
+        "repaired_count": 0
+      },
+      "report_markdown": "# Apple vs Microsoft · 研究报告\n\n对比 FY2025 Apple 与 Microsoft 的总营收、毛利率、营业利润率及研发费用率，分析两家公司盈利结构差异并说明口径边界。\n\nDeepSeek 生成 · deepseek-flash · 6 次模型请求 · 37087 Tokens\n\n## 核心摘要\n\nFY2025 Apple 总营收 416161 百万美元，约为 Microsoft 281724 百万美元的 1.48 倍，但 Microsoft 营收增速 14.93% 高于 Apple 的 6.43%。Microsoft 毛利率 68.82%、营业利润率 45.62% 均显著高于 Apple 的 46.91% 与 31.97%；Apple 研发费用率 8.30% 低于 Microsoft 的 11.53%。两家公司财年截止日不同，对比存在口径边界。\n\n## 一、营收规模与增速：Apple 体量领先，Microsoft 增长更快\n\n- Apple 营收规模约为 Microsoft 的 1.48 倍，当期差额 134437 百万美元，但同比增速落后 Microsoft 8.50 个百分点。 [SRC_015][SRC_029]\n\n## 二、毛利率：Microsoft 显著更高，但同比回落\n\n- FY2025 Apple 毛利润 195201 百万美元，毛利率 46.91%，较 FY2024 的 46.21% 提升 0.70 个百分点。 [SRC_028][SRC_015]\n- FY2025 Microsoft 毛利润 193893 百万美元，毛利率 68.82%，较 FY2024 的 69.76% 下降 0.94 个百分点。 [SRC_030][SRC_029]\n- 两家公司毛利润绝对额几乎持平（Apple 为 Microsoft 的 1.01 倍，差额 1308 百万美元），但 Microsoft 毛利率显著更高，反映其收入结构中软件与服务占比更高、直接成本占比更低。 [SRC_028][SRC_030]\n\n## 三、营业利润率：Microsoft 费用杠杆更强\n\n- FY2025 Apple 营业利润 133050 百万美元，营业利润率 31.97%，同比提升 0.46 个百分点。 [SRC_027][SRC_015]\n- FY2025 Microsoft 营业利润 128528 百万美元，营业利润率 45.62%，同比提升 0.98 个百分点。 [SRC_031][SRC_029]\n\n## 四、研发费用率：Apple 绝对额略高，Microsoft 强度更高\n\n- FY2025 Apple 研发费用 34550 百万美元，研发费用率 8.30%，同比提升 0.28 个百分点。 [SRC_025][SRC_015]\n- FY2025 Microsoft 研发费用 32488 百万美元，研发费用率 11.53%，同比下降 0.51 个百分点。 [SRC_033][SRC_029]\n\n## 五、盈利结构差异与口径边界\n\n- 结构差异：Apple 以硬件产品为主，毛利率较低但营收体量大；Microsoft 以软件与云服务为主，毛利率与营业利润率均更高，且研发投入强度更大，属于高毛利、高费用投入、高营业利润率的模式。 [SRC_015][SRC_028][SRC_030][SRC_033]\n- 口径边界一：Apple 财年截至每年 9 月最后一个周六，Microsoft 财年截至每年 6 月 30 日，两者 FY2025 覆盖的日历区间并不完全重合，同比与横向对比均受此影响。 [SRC_045]\n- 口径边界二：两家公司共同覆盖的完整对比财年为 FY2024 与 FY2025，金额单位均为百万美元；当前快照仅含合并损益表及核心业务/地区分部年度收入，不含员工数、市值、资产负债表项目、单季度数据或产品出货量。 [SRC_045][SRC_046]\n\n## 衍生比率核算\n\n| 实体 | 比率名称 | 财年 | 上年 | 当年 | 同比变动(百分点) | 来源 |\n| --- | --- | --- | ---: | ---: | ---: | --- |\n| Apple | Apple 毛利率 | FY2025 | 46.21% | 46.91% | +0.70pp | SRC_028 / SRC_015 |\n| Apple | Apple 营业利润率 | FY2025 | 31.51% | 31.97% | +0.46pp | SRC_027 / SRC_015 |\n| Apple | Apple 研发费用率 | FY2025 | 8.02% | 8.30% | +0.28pp | SRC_025 / SRC_015 |\n| Microsoft | Microsoft 毛利率 | FY2025 | 69.76% | 68.82% | -0.94pp | SRC_030 / SRC_029 |\n| Microsoft | Microsoft 营业利润率 | FY2025 | 44.64% | 45.62% | +0.98pp | SRC_031 / SRC_029 |\n| Microsoft | Microsoft 研发费用率 | FY2025 | 12.04% | 11.53% | -0.51pp | SRC_033 / SRC_029 |\n\n## 风险与交叉核验\n\n- 财年截止日不一致（Apple 9 月底、Microsoft 6 月底）导致 FY2025 并非同一日历区间，横向比较存在时间错配风险，尤其在宏观或汇率波动年份可能放大差异。 [SRC_045]\n- 毛利率与营业利润率均为按合并损益表口径计算的比率，未剔除业务结构、地区结构与一次性项目影响，不能直接等同于经营效率优劣。 [SRC_046]\n\n## 信息缺口与研究边界\n\n- 材料未包含两家公司的分部收入明细与产品/服务结构占比，无法量化硬件与软件服务对毛利率差异的贡献。\n- 材料不含资产负债表项目、现金储备、员工总数、市值与股价，无法评估资本结构与估值层面的差异。\n- 材料不含单季度（Q1–Q4）数据，无法观察年内趋势与季节性。\n- 材料未提供研发费用资本化政策与税收影响，研发费用率的可比性存在口径不确定性。\n- 材料未包含净利润与每股收益的对比分析所需完整口径说明（虽有净利润指标，但未纳入本次对比范围）。\n\n## 引用材料\n\n- [SRC_015] Apple · FY2025 · 总营收 · Apple FY2025 · 合并损益表第 1 页 https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf#page=1\n- [SRC_025] Apple · FY2025 · 研发费用 · Apple FY2025 · 合并损益表第 1 页 https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf#page=1\n- [SRC_027] Apple · FY2025 · 营业利润 · Apple FY2025 · 合并损益表第 1 页 https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf#page=1\n- [SRC_028] Apple · FY2025 · 毛利润 · Apple FY2025 · 合并损益表第 1 页 https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf#page=1\n- [SRC_029] Microsoft · FY2025 · 总营收 · Microsoft FY2025 · Form 10-K 合并财务报表 https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast\n- [SRC_030] Microsoft · FY2025 · 毛利润 · Microsoft FY2025 · Form 10-K 合并财务报表 https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast\n- [SRC_031] Microsoft · FY2025 · 营业利润 · Microsoft FY2025 · Form 10-K 合并财务报表 https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast\n- [SRC_033] Microsoft · FY2025 · 研发费用 · Microsoft FY2025 · Form 10-K 合并财务报表 https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast\n- [SRC_045] 跨公司财年与口径说明 · Apple vs Microsoft · 跨公司研究口径说明\n- [SRC_046] 数据覆盖边界说明 · 未包含维度 · 跨公司研究口径说明",
+      "follow_ups": [
+        {
+          "question": "FY2025 微软智能云和苹果服务收入谁增速更快？",
+          "response": {
+            "run": {
+              "version": 2,
+              "mode": "deepseek",
+              "reason": null,
+              "claims": [
+                {
+                  "text": "微软智能云收入 FY2025 为 106265 百万美元，较 FY2024 的 87464 百万美元增加 18801 百万美元，同比增长 21.50%。",
+                  "source_ids": [
+                    "SRC_035"
+                  ]
+                },
+                {
+                  "text": "苹果服务收入 FY2025 为 109158 百万美元，较 FY2024 的 96169 百万美元增加 12989 百万美元，同比增长 13.51%。",
+                  "source_ids": [
+                    "SRC_017"
+                  ]
+                },
+                {
+                  "text": "两者同比增速相差 7.99 个百分点，微软智能云增速明显快于苹果服务收入。",
+                  "source_ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ]
+                },
+                {
+                  "text": "FY2025 苹果服务收入比微软智能云收入高 2893 百万美元，约为后者的 1.03 倍，规模基本相当。",
+                  "source_ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ]
+                },
+                {
+                  "text": "苹果服务收入 FY2025 同比增加 12989 百万美元，微软智能云收入同比增加 18801 百万美元，后者增量更大。",
+                  "source_ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "name": "security_scan",
+                  "scanned_docs": 46,
+                  "flagged_ids": [],
+                  "alerts": [],
+                  "status": "clean"
+                },
+                {
+                  "name": "hybrid",
+                  "ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ],
+                  "scores": {
+                    "SRC_017": 4.8641,
+                    "SRC_035": 4.8115
+                  },
+                  "ms": 1,
+                  "count": 46,
+                  "details": [
+                    {
+                      "id": "SRC_017",
+                      "score": 4.8641,
+                      "bm25": 18.8732,
+                      "vector": 0.446,
+                      "rrf": 0.05698,
+                      "rerank": 4.8641,
+                      "matched_concepts": [
+                        "services"
+                      ]
+                    },
+                    {
+                      "id": "SRC_035",
+                      "score": 4.8115,
+                      "bm25": 15.9571,
+                      "vector": 0.4398,
+                      "rrf": 0.05581,
+                      "rerank": 4.8115,
+                      "matched_concepts": [
+                        "intelligent_cloud"
+                      ]
+                    }
+                  ],
+                  "rewrite": {
+                    "original": "FY2025 微软智能云和苹果服务收入谁增速更快？",
+                    "entities": [
+                      "Apple",
+                      "Microsoft"
+                    ],
+                    "years": [
+                      2025
+                    ],
+                    "concepts": [
+                      "intelligent_cloud",
+                      "services"
+                    ],
+                    "inferred_ratios": [],
+                    "expanded_queries": [
+                      "FY2025 微软智能云和苹果服务收入谁增速更快？",
+                      "服务收入 服务业务 services 智能云 云计算 云业务"
+                    ]
+                  }
+                },
+                {
+                  "name": "model",
+                  "ms": 1034,
+                  "action": "tool",
+                  "prompt_tokens": 1959,
+                  "completion_tokens": 167
+                },
+                {
+                  "name": "plan",
+                  "steps": [
+                    {
+                      "id": "s1",
+                      "title": "读取 Apple FY2025 服务收入与 Microsoft FY2025 智能云收入原文",
+                      "status": "in_progress",
+                      "note": ""
+                    },
+                    {
+                      "id": "s2",
+                      "title": "计算两者同比增速并跨公司对比",
+                      "status": "pending",
+                      "note": ""
+                    },
+                    {
+                      "id": "s3",
+                      "title": "补充口径/风险说明并输出结论",
+                      "status": "pending",
+                      "note": ""
+                    }
+                  ],
+                  "ms": 1
+                },
+                {
+                  "name": "read_materials",
+                  "ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ],
+                  "ms": 1
+                },
+                {
+                  "name": "model",
+                  "ms": 1625,
+                  "action": "tool",
+                  "prompt_tokens": 2331,
+                  "completion_tokens": 128
+                },
+                {
+                  "name": "compare_metrics",
+                  "ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ],
+                  "ms": 1
+                },
+                {
+                  "name": "cross_compare",
+                  "ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ],
+                  "calc_id": "CMP_001",
+                  "ms": 3
+                },
+                {
+                  "name": "model",
+                  "ms": 624,
+                  "action": "tool",
+                  "prompt_tokens": 2899,
+                  "completion_tokens": 129
+                },
+                {
+                  "name": "plan",
+                  "steps": [
+                    {
+                      "id": "s1",
+                      "title": "读取 Apple FY2025 服务收入与 Microsoft FY2025 智能云收入原文",
+                      "status": "done",
+                      "note": ""
+                    },
+                    {
+                      "id": "s2",
+                      "title": "计算两者同比增速并跨公司对比",
+                      "status": "done",
+                      "note": ""
+                    },
+                    {
+                      "id": "s3",
+                      "title": "补充口径/风险说明并输出结论",
+                      "status": "done",
+                      "note": ""
+                    }
+                  ],
+                  "ms": 1
+                },
+                {
+                  "name": "model",
+                  "ms": 2246,
+                  "action": "answer",
+                  "prompt_tokens": 3050,
+                  "completion_tokens": 519
+                },
+                {
+                  "name": "reflect",
+                  "status": "retrying",
+                  "rejected_count": 1,
+                  "reasons": [
+                    "metric_mismatch"
+                  ]
+                },
+                {
+                  "name": "model",
+                  "ms": 1756,
+                  "action": "reflect",
+                  "prompt_tokens": 2337,
+                  "completion_tokens": 519
+                },
+                {
+                  "name": "reflect",
+                  "status": "done",
+                  "before_rejected": 1,
+                  "after_rejected": 0,
+                  "repaired": 1
+                },
+                {
+                  "name": "verify",
+                  "accepted": 5,
+                  "rejected": [],
+                  "repaired": 1
+                }
+              ],
+              "calculations": {
+                "SRC_017": {
+                  "name": "服务收入",
+                  "year": 2025,
+                  "previous": 96169,
+                  "current": 109158,
+                  "delta": 12989,
+                  "growth_pct": "13.51",
+                  "unit": "百万美元"
+                },
+                "SRC_035": {
+                  "name": "智能云收入",
+                  "year": 2025,
+                  "previous": 87464,
+                  "current": 106265,
+                  "delta": 18801,
+                  "growth_pct": "21.50",
+                  "unit": "百万美元"
+                },
+                "CMP_001": {
+                  "kind": "cross_compare",
+                  "name": "Apple服务收入 vs Microsoft智能云收入",
+                  "entity_a": "Apple",
+                  "entity_b": "Microsoft",
+                  "metric_a": {
+                    "name": "服务收入",
+                    "year": 2025,
+                    "previous": 96169,
+                    "current": 109158,
+                    "delta": 12989,
+                    "growth_pct": "13.51",
+                    "unit": "百万美元"
+                  },
+                  "metric_b": {
+                    "name": "智能云收入",
+                    "year": 2025,
+                    "previous": 87464,
+                    "current": 106265,
+                    "delta": 18801,
+                    "growth_pct": "21.50",
+                    "unit": "百万美元"
+                  },
+                  "current_diff": 2893,
+                  "multiple": "1.03",
+                  "growth_diff_pp": "-7.99",
+                  "caveat": "注：Apple 财年截止 9 月底，Microsoft 财年截止 6 月底。",
+                  "unit": "百万美元",
+                  "source_id_a": "SRC_017",
+                  "source_id_b": "SRC_035"
+                }
+              },
+              "usage": {
+                "calls": 5,
+                "prompt_tokens": 12576,
+                "completion_tokens": 1462
+              },
+              "duration_ms": 7297,
+              "budget": 7,
+              "model": "deepseek-flash",
+              "read_ids": [
+                "SRC_017",
+                "SRC_035"
+              ],
+              "executive_summary": "FY2025 微软智能云收入同比增速 21.50%，高于苹果服务收入的 13.51%，增速领先约 7.99 个百分点。规模上苹果服务收入 109158 百万美元，略高于微软智能云的 106265 百万美元，约为后者的 1.03 倍。两者财年截止月份不同，比较需注意口径差异。",
+              "sections": [
+                {
+                  "title": "增速对比：微软智能云更快",
+                  "claims": [
+                    {
+                      "text": "微软智能云收入 FY2025 为 106265 百万美元，较 FY2024 的 87464 百万美元增加 18801 百万美元，同比增长 21.50%。",
+                      "source_ids": [
+                        "SRC_035"
+                      ]
+                    },
+                    {
+                      "text": "苹果服务收入 FY2025 为 109158 百万美元，较 FY2024 的 96169 百万美元增加 12989 百万美元，同比增长 13.51%。",
+                      "source_ids": [
+                        "SRC_017"
+                      ]
+                    },
+                    {
+                      "text": "两者同比增速相差 7.99 个百分点，微软智能云增速明显快于苹果服务收入。",
+                      "source_ids": [
+                        "SRC_017",
+                        "SRC_035"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "规模对比：苹果服务收入仍略高",
+                  "claims": [
+                    {
+                      "text": "FY2025 苹果服务收入比微软智能云收入高 2893 百万美元，约为后者的 1.03 倍，规模基本相当。",
+                      "source_ids": [
+                        "SRC_017",
+                        "SRC_035"
+                      ]
+                    },
+                    {
+                      "text": "苹果服务收入 FY2025 同比增加 12989 百万美元，微软智能云收入同比增加 18801 百万美元，后者增量更大。",
+                      "source_ids": [
+                        "SRC_017",
+                        "SRC_035"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "risks": [
+                {
+                  "text": "两家公司财年截止月份不同：苹果财年截止 9 月底，微软财年截止 6 月底，因此 FY2025 增速对比并非完全同期口径，可能受季节性因素影响。",
+                  "source_ids": [
+                    "SRC_017",
+                    "SRC_035"
+                  ]
+                }
+              ],
+              "information_gaps": [
+                "材料仅提供服务收入与智能云收入两项指标，未包含两家公司总收入、分部利润率或 Azure 单独增速等细分数据。",
+                "未提供 FY2026 数据，无法判断增速趋势是否延续。",
+                "未说明苹果服务收入与微软智能云收入的具体业务构成差异，口径可比性有限。"
+              ],
+              "plan": [
+                {
+                  "id": "s1",
+                  "title": "读取 Apple FY2025 服务收入与 Microsoft FY2025 智能云收入原文",
+                  "status": "done",
+                  "note": ""
+                },
+                {
+                  "id": "s2",
+                  "title": "计算两者同比增速并跨公司对比",
+                  "status": "done",
+                  "note": ""
+                },
+                {
+                  "id": "s3",
+                  "title": "补充口径/风险说明并输出结论",
+                  "status": "done",
+                  "note": ""
+                }
+              ],
+              "charts": {
+                "growth_comparison": [
+                  {
+                    "source_id": "SRC_017",
+                    "entity": "Apple",
+                    "name": "服务收入",
+                    "year": 2025,
+                    "previous": 96169,
+                    "current": 109158,
+                    "delta": 12989,
+                    "growth_pct": 13.51
+                  },
+                  {
+                    "source_id": "SRC_035",
+                    "entity": "Microsoft",
+                    "name": "智能云收入",
+                    "year": 2025,
+                    "previous": 87464,
+                    "current": 106265,
+                    "delta": 18801,
+                    "growth_pct": 21.5
+                  }
+                ],
+                "ratio_comparison": [],
+                "entity_comparison": [
+                  {
+                    "id": "CMP_001",
+                    "label": "Apple服务收入 vs Microsoft智能云收入",
+                    "source_id_a": "SRC_017",
+                    "source_id_b": "SRC_035",
+                    "entity_a": "Apple",
+                    "entity_b": "Microsoft",
+                    "value_a": 109158,
+                    "value_b": 106265,
+                    "growth_a": 13.51,
+                    "growth_b": 21.5,
+                    "multiple": 1.03
+                  }
+                ]
+              },
+              "cost_estimate_cny": 0.029538,
+              "security": {
+                "scanned_docs": 46,
+                "flagged_ids": [],
+                "alerts": [],
+                "status": "clean"
+              },
+              "repaired_count": 1
+            },
+            "answer": "- 微软智能云收入 FY2025 为 106265 百万美元，较 FY2024 的 87464 百万美元增加 18801 百万美元，同比增长 21.50%。 [SRC_035]\n- 苹果服务收入 FY2025 为 109158 百万美元，较 FY2024 的 96169 百万美元增加 12989 百万美元，同比增长 13.51%。 [SRC_017]\n- 两者同比增速相差 7.99 个百分点，微软智能云增速明显快于苹果服务收入。 [SRC_017][SRC_035]\n- FY2025 苹果服务收入比微软智能云收入高 2893 百万美元，约为后者的 1.03 倍，规模基本相当。 [SRC_017][SRC_035]\n- 苹果服务收入 FY2025 同比增加 12989 百万美元，微软智能云收入同比增加 18801 百万美元，后者增量更大。 [SRC_017][SRC_035]",
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "citations": [
+              {
+                "source_id": "SRC_035",
+                "title": "Microsoft · FY2025 · 智能云收入",
+                "source_name": "Microsoft FY2025 · Form 10-K 合并财务报表",
+                "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast",
+                "authority_level": "HIGH"
+              },
+              {
+                "source_id": "SRC_017",
+                "title": "Apple · FY2025 · 服务收入",
+                "source_name": "Apple FY2025 · 合并损益表第 1 页",
+                "source_url": "https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf#page=1",
+                "authority_level": "HIGH"
+              }
+            ]
+          }
+        },
+        {
+          "question": "FY2025 Apple 和 Microsoft 的员工人数是多少？",
+          "response": {
+            "run": {
+              "version": 2,
+              "mode": "abstain",
+              "reason": "no_match",
+              "claims": [],
+              "events": [
+                {
+                  "name": "security_scan",
+                  "scanned_docs": 46,
+                  "flagged_ids": [],
+                  "alerts": [],
+                  "status": "clean"
+                },
+                {
+                  "name": "hybrid",
+                  "ids": [],
+                  "scores": {},
+                  "ms": 0,
+                  "count": 46
+                },
+                {
+                  "name": "verify",
+                  "accepted": 0,
+                  "rejected": []
+                }
+              ],
+              "calculations": {},
+              "usage": {
+                "calls": 0,
+                "prompt_tokens": 0,
+                "completion_tokens": 0
+              },
+              "duration_ms": 0,
+              "budget": 7,
+              "model": "deepseek-flash",
+              "read_ids": [],
+              "executive_summary": "",
+              "sections": [],
+              "risks": [],
+              "information_gaps": [
+                "当前资料库未覆盖该问题涉及的实体、指标或时间区间。"
+              ],
+              "plan": [],
+              "charts": {},
+              "cost_estimate_cny": 0.0,
+              "security": {
+                "scanned_docs": 46,
+                "flagged_ids": [],
+                "alerts": [],
+                "status": "clean"
+              },
+              "repaired_count": 0
+            },
+            "answer": "没有足够的可核验依据。请调整问题或补充资料。",
+            "model": "deepseek-flash",
+            "provider": "abstain",
+            "citations": []
+          }
+        }
+      ]
+    },
+    {
+      "task_id": 12,
+      "source": "saas_case",
+      "question": "综合 4 份尽调材料，分析星云协作在高速增长背后的核心风险、管理层与客户反馈之间的矛盾，以及尚未披露的信息缺口。",
+      "status": "COMPLETED",
+      "run": {
+        "version": 2,
+        "mode": "deepseek",
+        "reason": null,
+        "claims": [
+          {
+            "text": "FY2025总营收23,400万元，较FY2024的18,000万元增长30.00%；付费企业客户数由1,250家增至1,600家，同比增长28.00%，收入增速略高于客户数增速。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          },
+          {
+            "text": "Q3上线“星云AI会议与文档助手”后，周活跃团队数由4,200个提升至8,900个，增长111.90%，管理层据此判断公司处于高速扩张通道，并称中大型企业客单价提升明显。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          },
+          {
+            "text": "CEO简报以收入、客户数、活跃团队数三项增长指标为主轴，未披露留存、毛利、费用与现金流等质量指标，叙事口径偏乐观。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          },
+          {
+            "text": "FY2025综合毛利率71.50%，较FY2024的74.00%下降2.50个百分点；主因大模型推理算力成本由1,250万元增至2,100万元，同比增长68.00%。",
+            "source_ids": [
+              "SRC_002"
+            ]
+          },
+          {
+            "text": "为支撑大客户开拓，销售费用率由34.00%升至40.20%，同比上升6.20个百分点；全年净亏损1,850万元，虽较FY2024的2,400万元收窄22.92%，但经营现金流仍未实现全年转正。",
+            "source_ids": [
+              "SRC_002"
+            ]
+          },
+          {
+            "text": "大客户平均实施周期38天，较头部竞品“飞鸽云”的14天多出24天；过长定制交付推高实施人力成本（部分计入营业成本，拖累毛利率2.50个百分点），并拉长验收与回款周期。",
+            "source_ids": [
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "行业观察指出，若不重构可配置交付底座，继续依靠销售堆人扩张大客户将进一步恶化费用率，即当前增长模式对费用率与现金流具有结构性压力。",
+            "source_ids": [
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "年费50万元以上大客户NRR由FY2024的118.00%下滑至FY2025的104.00%，下降14.00个百分点，大客户存量扩张能力明显减弱。",
+            "source_ids": [
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "管理层称“中大型企业客单价提升明显”并预期乐观扩单，但客户成功部访谈12家未增购或缩减席位的大客户显示，大客户NRR已降至104.00%，扩单预期与实际留存表现存在明显张力。",
+            "source_ids": [
+              "SRC_001",
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "客户侧反馈的两项具体障碍为：金融与制造客户要求的细粒度权限审计功能延期4个月交付；私有化部署版本在并发超过2,000人时出现检索延迟，导致3家标杆客户暂停扩购。",
+            "source_ids": [
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "CEO简报以周活跃团队数增长111.90%作为AI商业化成效证据，但该指标未与付费转化、席位增购或NRR挂钩，无法支撑“客单价提升”的结论。",
+            "source_ids": [
+              "SRC_001",
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "财务口径显示销售费用率上升6.20个百分点是为支撑大客户开拓，而客户侧却出现标杆客户暂停扩购，说明大客户投入的边际产出正在下降。",
+            "source_ids": [
+              "SRC_002",
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "财务附注明确未披露研发人员具体人数、单客户获客成本（CAC）拆解及未来12个月现金流压力测试预测，无法评估获客效率与流动性安全边际。",
+            "source_ids": [
+              "SRC_002"
+            ]
+          },
+          {
+            "text": "材料未提供中小客群与整体口径的NRR、流失率与续费率，仅有年费50万元以上大客户的NRR数据，无法判断留存恶化是结构性还是局部现象。",
+            "source_ids": [
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "未披露算力成本与AI功能收入之间的对应关系，无法判断AI商业化是否覆盖其推理成本增量。",
+            "source_ids": [
+              "SRC_001",
+              "SRC_002"
+            ]
+          },
+          {
+            "text": "未披露实施人力成本在营业成本中的具体金额与占比，毛利率下降2.50个百分点中算力与交付人力各自的贡献无法量化拆分。",
+            "source_ids": [
+              "SRC_002",
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "未披露客户集中度（前十大客户收入占比）、合同负债与递延收入、回款账期等指标，无法评估收入质量与回款风险。",
+            "source_ids": [
+              "SRC_002",
+              "SRC_004"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "name": "security_scan",
+            "scanned_docs": 4,
+            "flagged_ids": [],
+            "alerts": [],
+            "status": "clean"
+          },
+          {
+            "name": "hybrid",
+            "ids": [
+              "SRC_001",
+              "SRC_003",
+              "SRC_004",
+              "SRC_002"
+            ],
+            "scores": {
+              "SRC_001": 3.4198,
+              "SRC_003": 2.5208,
+              "SRC_004": 1.7789,
+              "SRC_002": 1.4258
+            },
+            "ms": 0,
+            "count": 4,
+            "details": [
+              {
+                "id": "SRC_001",
+                "score": 3.4198,
+                "bm25": 15.4184,
+                "vector": 0.1104,
+                "rrf": 0.04488,
+                "rerank": 3.4198,
+                "matched_concepts": []
+              },
+              {
+                "id": "SRC_003",
+                "score": 2.5208,
+                "bm25": 6.0664,
+                "vector": 0.2655,
+                "rrf": 0.04046,
+                "rerank": 2.5208,
+                "matched_concepts": []
+              },
+              {
+                "id": "SRC_004",
+                "score": 1.7789,
+                "bm25": 3.7243,
+                "vector": 0.0946,
+                "rrf": 0.03175,
+                "rerank": 1.7789,
+                "matched_concepts": []
+              },
+              {
+                "id": "SRC_002",
+                "score": 1.4258,
+                "bm25": 6.2526,
+                "vector": 0.0,
+                "rrf": 0.01613,
+                "rerank": 1.4258,
+                "matched_concepts": []
+              }
+            ],
+            "rewrite": {
+              "original": "综合 4 份尽调材料，分析星云协作在高速增长背后的核心风险、管理层与客户反馈之间的矛盾，以及尚未披露的信息缺口。",
+              "entities": [],
+              "years": [],
+              "concepts": [
+                "retention_risk"
+              ],
+              "inferred_ratios": [],
+              "expanded_queries": [
+                "综合 4 份尽调材料，分析星云协作在高速增长背后的核心风险、管理层与客户反馈之间的矛盾，以及尚未披露的信息缺口。",
+                "留存 nrr 续约"
+              ]
+            }
+          },
+          {
+            "name": "model",
+            "ms": 889,
+            "action": "tool",
+            "prompt_tokens": 1577,
+            "completion_tokens": 208
+          },
+          {
+            "name": "plan",
+            "steps": [
+              {
+                "id": "s1",
+                "title": "通读4份尽调材料原文，提取关键指标与表述",
+                "status": "in_progress",
+                "note": ""
+              },
+              {
+                "id": "s2",
+                "title": "梳理高速增长背后的核心风险（财务/成本/交付/留存）",
+                "status": "pending",
+                "note": ""
+              },
+              {
+                "id": "s3",
+                "title": "识别管理层口径与客户反馈之间的矛盾点",
+                "status": "pending",
+                "note": ""
+              },
+              {
+                "id": "s4",
+                "title": "归纳未披露信息缺口与结论边界",
+                "status": "pending",
+                "note": ""
+              }
+            ],
+            "ms": 2
+          },
+          {
+            "name": "read_materials",
+            "ids": [
+              "SRC_001",
+              "SRC_002",
+              "SRC_003",
+              "SRC_004"
+            ],
+            "ms": 4
+          },
+          {
+            "name": "model",
+            "ms": 1178,
+            "action": "tool",
+            "prompt_tokens": 2920,
+            "completion_tokens": 105
+          },
+          {
+            "name": "search_materials",
+            "ids": [
+              "SRC_002",
+              "SRC_004"
+            ],
+            "query": "研发费用 研发人员 获客成本 CAC 现金流",
+            "ms": 3
+          },
+          {
+            "name": "search_materials",
+            "ids": [
+              "SRC_003",
+              "SRC_002",
+              "SRC_001",
+              "SRC_004"
+            ],
+            "query": "大客户 客单价 扩单 席位 增购",
+            "ms": 4
+          },
+          {
+            "name": "list_corpus_index",
+            "count": 4,
+            "ms": 3
+          },
+          {
+            "name": "model",
+            "ms": 1818,
+            "action": "tool",
+            "prompt_tokens": 4940,
+            "completion_tokens": 158
+          },
+          {
+            "name": "plan",
+            "steps": [
+              {
+                "id": "s1",
+                "title": "通读4份尽调材料原文，提取关键指标与表述",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s2",
+                "title": "梳理高速增长背后的核心风险（财务/成本/交付/留存）",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s3",
+                "title": "识别管理层口径与客户反馈之间的矛盾点",
+                "status": "done",
+                "note": ""
+              },
+              {
+                "id": "s4",
+                "title": "归纳未披露信息缺口与结论边界",
+                "status": "done",
+                "note": ""
+              }
+            ],
+            "ms": 1
+          },
+          {
+            "name": "model",
+            "ms": 6178,
+            "action": "answer",
+            "prompt_tokens": 5120,
+            "completion_tokens": 1585
+          },
+          {
+            "name": "reflect",
+            "status": "retrying",
+            "rejected_count": 1,
+            "reasons": [
+              "unsupported_number"
+            ]
+          },
+          {
+            "name": "model",
+            "ms": 4188,
+            "action": "reflect",
+            "prompt_tokens": 6028,
+            "completion_tokens": 1577
+          },
+          {
+            "name": "reflect",
+            "status": "done",
+            "before_rejected": 1,
+            "after_rejected": 0,
+            "repaired": 1
+          },
+          {
+            "name": "verify",
+            "accepted": 17,
+            "rejected": [],
+            "repaired": 1
+          }
+        ],
+        "calculations": {},
+        "usage": {
+          "calls": 5,
+          "prompt_tokens": 20585,
+          "completion_tokens": 3633
+        },
+        "duration_ms": 14410,
+        "budget": 7,
+        "model": "deepseek-flash",
+        "read_ids": [
+          "SRC_001",
+          "SRC_002",
+          "SRC_003",
+          "SRC_004"
+        ],
+        "executive_summary": "星云协作FY2025营收23,400万元、同比增长30.00%，付费客户1,600家、同比增长28.00%，但增长质量存疑：毛利率下降2.50个百分点至71.50%，销售费用率升至40.20%，净亏损1,850万元且经营现金流未转正。大客户NRR由118.00%降至104.00%，交付延期与私有化性能问题导致标杆客户暂停扩购，与CEO“客单价提升明显”的乐观口径形成张力。",
+        "sections": [
+          {
+            "title": "一、增长表象：规模扩张与AI叙事",
+            "claims": [
+              {
+                "text": "FY2025总营收23,400万元，较FY2024的18,000万元增长30.00%；付费企业客户数由1,250家增至1,600家，同比增长28.00%，收入增速略高于客户数增速。",
+                "source_ids": [
+                  "SRC_001"
+                ]
+              },
+              {
+                "text": "Q3上线“星云AI会议与文档助手”后，周活跃团队数由4,200个提升至8,900个，增长111.90%，管理层据此判断公司处于高速扩张通道，并称中大型企业客单价提升明显。",
+                "source_ids": [
+                  "SRC_001"
+                ]
+              },
+              {
+                "text": "CEO简报以收入、客户数、活跃团队数三项增长指标为主轴，未披露留存、毛利、费用与现金流等质量指标，叙事口径偏乐观。",
+                "source_ids": [
+                  "SRC_001"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "二、核心风险：增长以毛利与费用效率为代价",
+            "claims": [
+              {
+                "text": "FY2025综合毛利率71.50%，较FY2024的74.00%下降2.50个百分点；主因大模型推理算力成本由1,250万元增至2,100万元，同比增长68.00%。",
+                "source_ids": [
+                  "SRC_002"
+                ]
+              },
+              {
+                "text": "为支撑大客户开拓，销售费用率由34.00%升至40.20%，同比上升6.20个百分点；全年净亏损1,850万元，虽较FY2024的2,400万元收窄22.92%，但经营现金流仍未实现全年转正。",
+                "source_ids": [
+                  "SRC_002"
+                ]
+              },
+              {
+                "text": "大客户平均实施周期38天，较头部竞品“飞鸽云”的14天多出24天；过长定制交付推高实施人力成本（部分计入营业成本，拖累毛利率2.50个百分点），并拉长验收与回款周期。",
+                "source_ids": [
+                  "SRC_004"
+                ]
+              },
+              {
+                "text": "行业观察指出，若不重构可配置交付底座，继续依靠销售堆人扩张大客户将进一步恶化费用率，即当前增长模式对费用率与现金流具有结构性压力。",
+                "source_ids": [
+                  "SRC_004"
+                ]
+              },
+              {
+                "text": "年费50万元以上大客户NRR由FY2024的118.00%下滑至FY2025的104.00%，下降14.00个百分点，大客户存量扩张能力明显减弱。",
+                "source_ids": [
+                  "SRC_003"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "三、管理层口径与客户反馈的矛盾",
+            "claims": [
+              {
+                "text": "管理层称“中大型企业客单价提升明显”并预期乐观扩单，但客户成功部访谈12家未增购或缩减席位的大客户显示，大客户NRR已降至104.00%，扩单预期与实际留存表现存在明显张力。",
+                "source_ids": [
+                  "SRC_001",
+                  "SRC_003"
+                ]
+              },
+              {
+                "text": "客户侧反馈的两项具体障碍为：金融与制造客户要求的细粒度权限审计功能延期4个月交付；私有化部署版本在并发超过2,000人时出现检索延迟，导致3家标杆客户暂停扩购。",
+                "source_ids": [
+                  "SRC_003"
+                ]
+              },
+              {
+                "text": "CEO简报以周活跃团队数增长111.90%作为AI商业化成效证据，但该指标未与付费转化、席位增购或NRR挂钩，无法支撑“客单价提升”的结论。",
+                "source_ids": [
+                  "SRC_001",
+                  "SRC_003"
+                ]
+              },
+              {
+                "text": "财务口径显示销售费用率上升6.20个百分点是为支撑大客户开拓，而客户侧却出现标杆客户暂停扩购，说明大客户投入的边际产出正在下降。",
+                "source_ids": [
+                  "SRC_002",
+                  "SRC_003"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "四、尚未披露的信息缺口",
+            "claims": [
+              {
+                "text": "财务附注明确未披露研发人员具体人数、单客户获客成本（CAC）拆解及未来12个月现金流压力测试预测，无法评估获客效率与流动性安全边际。",
+                "source_ids": [
+                  "SRC_002"
+                ]
+              },
+              {
+                "text": "材料未提供中小客群与整体口径的NRR、流失率与续费率，仅有年费50万元以上大客户的NRR数据，无法判断留存恶化是结构性还是局部现象。",
+                "source_ids": [
+                  "SRC_003"
+                ]
+              },
+              {
+                "text": "未披露算力成本与AI功能收入之间的对应关系，无法判断AI商业化是否覆盖其推理成本增量。",
+                "source_ids": [
+                  "SRC_001",
+                  "SRC_002"
+                ]
+              },
+              {
+                "text": "未披露实施人力成本在营业成本中的具体金额与占比，毛利率下降2.50个百分点中算力与交付人力各自的贡献无法量化拆分。",
+                "source_ids": [
+                  "SRC_002",
+                  "SRC_004"
+                ]
+              },
+              {
+                "text": "未披露客户集中度（前十大客户收入占比）、合同负债与递延收入、回款账期等指标，无法评估收入质量与回款风险。",
+                "source_ids": [
+                  "SRC_002",
+                  "SRC_004"
+                ]
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "text": "管理层简报强调高速扩张与客单价提升，客户成功部纪要则显示大客户NRR下降14.00个百分点、3家标杆客户暂停扩购，两者对同一客群的判断方向相反。",
+            "source_ids": [
+              "SRC_001",
+              "SRC_003"
+            ]
+          },
+          {
+            "text": "毛利率下降2.50个百分点在财务文档中归因于大模型推理算力成本增长68.00%，在行业观察笔记中则归因于定制交付实施人力成本，两份材料对同一降幅的归因不一致，存在重复归因或口径混淆风险。",
+            "source_ids": [
+              "SRC_002",
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "净亏损同比收窄22.92%可能被解读为经营改善，但同期销售费用率上升6.20个百分点且经营现金流未转正，亏损收窄的可持续性存疑。",
+            "source_ids": [
+              "SRC_002"
+            ]
+          },
+          {
+            "text": "本材料包为结构化演示数据（虚构尽调演示资料），所有结论仅适用于演示场景，不构成对真实企业的判断。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          }
+        ],
+        "information_gaps": [
+          "未披露研发人员人数与研发费用率，无法评估AI产品投入强度与技术迭代能力。",
+          "未披露单客户获客成本（CAC）拆解与客户生命周期价值（LTV），无法计算获客回收期。",
+          "未披露未来12个月现金流压力测试与在手现金余额，无法判断资金链安全边际。",
+          "未披露中小客群及整体口径的NRR、流失率与续费率，留存分析仅覆盖年费50万元以上大客户。",
+          "未披露客户集中度、合同负债/递延收入与回款账期，收入质量与回款风险无法量化。",
+          "未披露算力成本与AI功能相关收入的对应关系，AI商业化的单位经济性无法验证。"
+        ],
+        "plan": [
+          {
+            "id": "s1",
+            "title": "通读4份尽调材料原文，提取关键指标与表述",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s2",
+            "title": "梳理高速增长背后的核心风险（财务/成本/交付/留存）",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s3",
+            "title": "识别管理层口径与客户反馈之间的矛盾点",
+            "status": "done",
+            "note": ""
+          },
+          {
+            "id": "s4",
+            "title": "归纳未披露信息缺口与结论边界",
+            "status": "done",
+            "note": ""
+          }
+        ],
+        "charts": {},
+        "cost_estimate_cny": 0.052069,
+        "security": {
+          "scanned_docs": 4,
+          "flagged_ids": [],
+          "alerts": [],
+          "status": "clean"
+        },
+        "repaired_count": 1
+      },
+      "report_markdown": "# 星云协作 SaaS · 研究报告\n\n综合 4 份尽调材料，分析星云协作在高速增长背后的核心风险、管理层与客户反馈之间的矛盾，以及尚未披露的信息缺口。\n\nDeepSeek 生成 · deepseek-flash · 5 次模型请求 · 24218 Tokens\n\n## 核心摘要\n\n星云协作FY2025营收23,400万元、同比增长30.00%，付费客户1,600家、同比增长28.00%，但增长质量存疑：毛利率下降2.50个百分点至71.50%，销售费用率升至40.20%，净亏损1,850万元且经营现金流未转正。大客户NRR由118.00%降至104.00%，交付延期与私有化性能问题导致标杆客户暂停扩购，与CEO“客单价提升明显”的乐观口径形成张力。\n\n## 一、增长表象：规模扩张与AI叙事\n\n- FY2025总营收23,400万元，较FY2024的18,000万元增长30.00%；付费企业客户数由1,250家增至1,600家，同比增长28.00%，收入增速略高于客户数增速。 [SRC_001]\n- Q3上线“星云AI会议与文档助手”后，周活跃团队数由4,200个提升至8,900个，增长111.90%，管理层据此判断公司处于高速扩张通道，并称中大型企业客单价提升明显。 [SRC_001]\n- CEO简报以收入、客户数、活跃团队数三项增长指标为主轴，未披露留存、毛利、费用与现金流等质量指标，叙事口径偏乐观。 [SRC_001]\n\n## 二、核心风险：增长以毛利与费用效率为代价\n\n- FY2025综合毛利率71.50%，较FY2024的74.00%下降2.50个百分点；主因大模型推理算力成本由1,250万元增至2,100万元，同比增长68.00%。 [SRC_002]\n- 为支撑大客户开拓，销售费用率由34.00%升至40.20%，同比上升6.20个百分点；全年净亏损1,850万元，虽较FY2024的2,400万元收窄22.92%，但经营现金流仍未实现全年转正。 [SRC_002]\n- 大客户平均实施周期38天，较头部竞品“飞鸽云”的14天多出24天；过长定制交付推高实施人力成本（部分计入营业成本，拖累毛利率2.50个百分点），并拉长验收与回款周期。 [SRC_004]\n- 行业观察指出，若不重构可配置交付底座，继续依靠销售堆人扩张大客户将进一步恶化费用率，即当前增长模式对费用率与现金流具有结构性压力。 [SRC_004]\n- 年费50万元以上大客户NRR由FY2024的118.00%下滑至FY2025的104.00%，下降14.00个百分点，大客户存量扩张能力明显减弱。 [SRC_003]\n\n## 三、管理层口径与客户反馈的矛盾\n\n- 管理层称“中大型企业客单价提升明显”并预期乐观扩单，但客户成功部访谈12家未增购或缩减席位的大客户显示，大客户NRR已降至104.00%，扩单预期与实际留存表现存在明显张力。 [SRC_001][SRC_003]\n- 客户侧反馈的两项具体障碍为：金融与制造客户要求的细粒度权限审计功能延期4个月交付；私有化部署版本在并发超过2,000人时出现检索延迟，导致3家标杆客户暂停扩购。 [SRC_003]\n- CEO简报以周活跃团队数增长111.90%作为AI商业化成效证据，但该指标未与付费转化、席位增购或NRR挂钩，无法支撑“客单价提升”的结论。 [SRC_001][SRC_003]\n- 财务口径显示销售费用率上升6.20个百分点是为支撑大客户开拓，而客户侧却出现标杆客户暂停扩购，说明大客户投入的边际产出正在下降。 [SRC_002][SRC_003]\n\n## 四、尚未披露的信息缺口\n\n- 财务附注明确未披露研发人员具体人数、单客户获客成本（CAC）拆解及未来12个月现金流压力测试预测，无法评估获客效率与流动性安全边际。 [SRC_002]\n- 材料未提供中小客群与整体口径的NRR、流失率与续费率，仅有年费50万元以上大客户的NRR数据，无法判断留存恶化是结构性还是局部现象。 [SRC_003]\n- 未披露算力成本与AI功能收入之间的对应关系，无法判断AI商业化是否覆盖其推理成本增量。 [SRC_001][SRC_002]\n- 未披露实施人力成本在营业成本中的具体金额与占比，毛利率下降2.50个百分点中算力与交付人力各自的贡献无法量化拆分。 [SRC_002][SRC_004]\n- 未披露客户集中度（前十大客户收入占比）、合同负债与递延收入、回款账期等指标，无法评估收入质量与回款风险。 [SRC_002][SRC_004]\n\n## 风险与交叉核验\n\n- 管理层简报强调高速扩张与客单价提升，客户成功部纪要则显示大客户NRR下降14.00个百分点、3家标杆客户暂停扩购，两者对同一客群的判断方向相反。 [SRC_001][SRC_003]\n- 毛利率下降2.50个百分点在财务文档中归因于大模型推理算力成本增长68.00%，在行业观察笔记中则归因于定制交付实施人力成本，两份材料对同一降幅的归因不一致，存在重复归因或口径混淆风险。 [SRC_002][SRC_004]\n- 净亏损同比收窄22.92%可能被解读为经营改善，但同期销售费用率上升6.20个百分点且经营现金流未转正，亏损收窄的可持续性存疑。 [SRC_002]\n- 本材料包为结构化演示数据（虚构尽调演示资料），所有结论仅适用于演示场景，不构成对真实企业的判断。 [SRC_001]\n\n## 信息缺口与研究边界\n\n- 未披露研发人员人数与研发费用率，无法评估AI产品投入强度与技术迭代能力。\n- 未披露单客户获客成本（CAC）拆解与客户生命周期价值（LTV），无法计算获客回收期。\n- 未披露未来12个月现金流压力测试与在手现金余额，无法判断资金链安全边际。\n- 未披露中小客群及整体口径的NRR、流失率与续费率，留存分析仅覆盖年费50万元以上大客户。\n- 未披露客户集中度、合同负债/递延收入与回款账期，收入质量与回款风险无法量化。\n- 未披露算力成本与AI功能相关收入的对应关系，AI商业化的单位经济性无法验证。\n\n## 引用材料\n\n- [SRC_001] 01 · CEO 年度经营简报（虚构尽调演示资料） · 星云协作 SaaS · FY2025 年度经营复盘（CEO 简报） · 第 1–320 字符 · 内部经营简报\n- [SRC_002] 02 · 财务部核心指标与成本核算（虚构尽调演示资料） · FY2025 核心财务与费用结构说明 · 第 1–374 字符 · 财务核算表\n- [SRC_003] 03 · 客户成功部大客户续约与流失纪要（虚构尽调演示资料） · FY2025 大客户留存（NRR）专项复盘 · 第 1–284 字符 · 客户访谈纪要\n- [SRC_004] 04 · 行业竞品与交付效率观察笔记（虚构尽调演示资料） · 协同 SaaS 竞品交付与定价观察 · 第 1–225 字符 · 行业调研笔记",
+      "follow_ups": []
+    }
+  ]
+}

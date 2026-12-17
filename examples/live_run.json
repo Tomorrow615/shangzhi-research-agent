@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-16",
+  "snapshot": "Apple FY2025 & FY2026, before narrowing the candidate list by metric",
+  "items": [
+    {
+      "question": "FY2026，iPhone 和服务业务谁的收入增速更快？分别对比同比增速和收入增量。",
+      "run": {
+        "version": 1,
+        "mode": "deepseek",
+        "reason": null,
+        "claims": [
+          {
+            "text": "FY2026 iPhone 收入同比增速为 21.24%，高于服务收入的 12.96%，因此 iPhone 收入增速更快。",
+            "source_ids": [
+              "SRC_003",
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "从收入增量看，iPhone 收入增加 44512 百万美元，服务收入增加 14143 百万美元，iPhone 的增量更大。",
+            "source_ids": [
+              "SRC_003",
+              "SRC_004"
+            ]
+          },
+          {
+            "text": "FY2026 iPhone 收入为 254098 百万美元，服务收入为 123301 百万美元。",
+            "source_ids": [
+              "SRC_003",
+              "SRC_004"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "name": "bm25",
+            "ids": [
+              "SRC_003",
+              "SRC_004",
+              "SRC_005",
+              "SRC_006",
+              "SRC_002",
+              "SRC_009",
+              "SRC_010",
+              "SRC_008",
+              "SRC_007",
+              "SRC_001"
+            ],
+            "scores": {
+              "SRC_003": 9.79947,
+              "SRC_004": 7.48283,
+              "SRC_005": 2.90393,
+              "SRC_006": 2.90393,
+              "SRC_002": 2.78689,
+              "SRC_009": 1.78172,
+              "SRC_010": 1.78172,
+              "SRC_008": 1.68938,
+              "SRC_007": 1.57293,
+              "SRC_001": 1.50915
+            },
+            "ms": 0,
+            "count": 28
+          },
+          {
+            "name": "model",
+            "ms": 1041,
+            "action": "tool",
+            "prompt_tokens": 1003,
+            "completion_tokens": 45
+          },
+          {
+            "name": "compare_metrics",
+            "ids": [
+              "SRC_003",
+              "SRC_004"
+            ],
+            "ms": 1
+          },
+          {
+            "name": "model",
+            "ms": 783,
+            "action": "answer",
+            "prompt_tokens": 1154,
+            "completion_tokens": 144
+          },
+          {
+            "name": "verify",
+            "accepted": 3,
+            "rejected": []
+          }
+        ],
+        "calculations": {
+          "SRC_003": {
+            "name": "服务收入",
+            "year": 2026,
+            "previous": 109158,
+            "current": 123301,
+            "delta": 14143,
+            "growth_pct": "12.96",
+            "unit": "百万美元"
+          },
+          "SRC_004": {
+            "name": "iPhone 收入",
+            "year": 2026,
+            "previous": 209586,
+            "current": 254098,
+            "delta": 44512,
+            "growth_pct": "21.24",
+            "unit": "百万美元"
+          }
+        },
+        "usage": {
+          "calls": 2,
+          "prompt_tokens": 2157,
+          "completion_tokens": 189
+        },
+        "duration_ms": 1826,
+        "budget": 4,
+        "model": "deepseek-flash",
+        "read_ids": [
+          "SRC_003",
+          "SRC_004"
+        ]
+      }
+    },
+    {
+      "question": "FY2026 大中华区收入同比增速高于总营收吗？",
+      "run": {
+        "version": 1,
+        "mode": "deepseek",
+        "reason": null,
+        "claims": [
+          {
+            "text": "是，FY2026 大中华区收入同比增速为 27.96%，高于总营收的 15.06%。",
+            "source_ids": [
+              "SRC_008",
+              "SRC_001"
+            ]
+          },
+          {
+            "text": "大中华区收入由 FY2025 的 64377 百万美元增至 FY2026 的 82378 百万美元，增量 18001 百万美元。",
+            "source_ids": [
+              "SRC_008"
+            ]
+          },
+          {
+            "text": "总营收由 FY2025 的 416161 百万美元增至 FY2026 的 478834 百万美元，增量 62673 百万美元。",
+            "source_ids": [
+              "SRC_001"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "name": "bm25",
+            "ids": [
+              "SRC_008",
+              "SRC_001",
+              "SRC_004",
+              "SRC_005",
+              "SRC_006",
+              "SRC_003",
+              "SRC_009",
+              "SRC_010",
+              "SRC_002",
+              "SRC_007"
+            ],
+            "scores": {
+              "SRC_008": 17.32727,
+              "SRC_001": 9.56749,
+              "SRC_004": 1.82446,
+              "SRC_005": 1.82446,
+              "SRC_006": 1.82446,
+              "SRC_003": 1.78172,
+              "SRC_009": 1.78172,
+              "SRC_010": 1.78172,
+              "SRC_002": 1.76792,
+              "SRC_007": 1.57293
+            },
+            "ms": 0,
+            "count": 28
+          },
+          {
+            "name": "model",
+            "ms": 515,
+            "action": "tool",
+            "prompt_tokens": 997,
+            "completion_tokens": 45
+          },
+          {
+            "name": "compare_metrics",
+            "ids": [
+              "SRC_008",
+              "SRC_001"
+            ],
+            "ms": 1
+          },
+          {
+            "name": "model",
+            "ms": 940,
+            "action": "answer",
+            "prompt_tokens": 1149,
+            "completion_tokens": 148
+          },
+          {
+            "name": "verify",
+            "accepted": 3,
+            "rejected": []
+          }
+        ],
+        "calculations": {
+          "SRC_008": {
+            "name": "大中华区收入",
+            "year": 2026,
+            "previous": 64377,
+            "current": 82378,
+            "delta": 18001,
+            "growth_pct": "27.96",
+            "unit": "百万美元"
+          },
+          "SRC_001": {
+            "name": "总营收",
+            "year": 2026,
+            "previous": 416161,
+            "current": 478834,
+            "delta": 62673,
+            "growth_pct": "15.06",
+            "unit": "百万美元"
+          }
+        },
+        "usage": {
+          "calls": 2,
+          "prompt_tokens": 2146,
+          "completion_tokens": 193
+        },
+        "duration_ms": 1456,
+        "budget": 4,
+        "model": "deepseek-flash",
+        "read_ids": [
+          "SRC_008",
+          "SRC_001"
+        ]
+      }
+    }
+  ]
+}

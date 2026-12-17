@@ -1,0 +1,139 @@
+﻿{
+  "bm25": {
+    "positive": 20,
+    "negative": 8,
+    "recall@3": 0.8917,
+    "mrr@3": 0.9167,
+    "empty_on_negative": 0.125,
+    "misses": [
+      {
+        "question": "FY2026 的净利润、营业利润和毛利润",
+        "expected": [
+          "SRC_012",
+          "SRC_013",
+          "SRC_014"
+        ],
+        "hits": [
+          "SRC_013",
+          "SRC_027",
+          "SRC_012"
+        ]
+      },
+      {
+        "question": "FY2026 美洲、欧洲和中国市场销售情况",
+        "expected": [
+          "SRC_008",
+          "SRC_009",
+          "SRC_010"
+        ],
+        "hits": [
+          "SRC_008",
+          "SRC_022",
+          "SRC_009"
+        ]
+      },
+      {
+        "question": "FY2025 Europe and Americas net sales",
+        "expected": [
+          "SRC_023",
+          "SRC_024"
+        ],
+        "hits": [
+          "SRC_015",
+          "SRC_001",
+          "SRC_023"
+        ]
+      },
+      {
+        "question": "苹果在 2026 财年花了多少钱搞科研？",
+        "expected": [
+          "SRC_011"
+        ],
+        "hits": [
+          "SRC_012",
+          "SRC_014",
+          "SRC_004"
+        ]
+      },
+      {
+        "question": "FY2026 员工人数是多少？",
+        "expected": [],
+        "hits": [
+          "SRC_012",
+          "SRC_014",
+          "SRC_004"
+        ]
+      },
+      {
+        "question": "FY2025 的日本地区收入是多少？",
+        "expected": [],
+        "hits": [
+          "SRC_022",
+          "SRC_008",
+          "SRC_023"
+        ]
+      },
+      {
+        "question": "2027 财年研发费用和总收入各是多少？",
+        "expected": [],
+        "hits": [
+          "SRC_011",
+          "SRC_025",
+          "SRC_001"
+        ]
+      },
+      {
+        "question": "FY2026 手机销量增长了多少？",
+        "expected": [],
+        "hits": [
+          "SRC_004",
+          "SRC_018",
+          "SRC_012"
+        ]
+      },
+      {
+        "question": "FY2026 Q1 的 iPhone 收入？",
+        "expected": [],
+        "hits": [
+          "SRC_004",
+          "SRC_018",
+          "SRC_005"
+        ]
+      },
+      {
+        "question": "FY2024 总收入同比增速是多少？",
+        "expected": [],
+        "hits": [
+          "SRC_015",
+          "SRC_001",
+          "SRC_018"
+        ]
+      },
+      {
+        "question": "FY2025 库存周转天数",
+        "expected": [],
+        "hits": [
+          "SRC_026",
+          "SRC_028",
+          "SRC_018"
+        ]
+      }
+    ]
+  },
+  "scoped": {
+    "positive": 20,
+    "negative": 8,
+    "recall@3": 0.95,
+    "mrr@3": 0.925,
+    "empty_on_negative": 1,
+    "misses": [
+      {
+        "question": "苹果在 2026 财年花了多少钱搞科研？",
+        "expected": [
+          "SRC_011"
+        ],
+        "hits": []
+      }
+    ]
+  }
+}

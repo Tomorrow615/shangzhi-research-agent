@@ -1,0 +1,23 @@
+.venv/
+.local/
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+*.sqlite*
+*.db
+*.log
+*.tsbuildinfo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Personal interview notes stay in the local checkout.
+/INTERVIEW.md
+*.secret
